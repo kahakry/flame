@@ -15,7 +15,6 @@
         <module>flame-boot-parent</module>
         <module>flame-fx-parent</module>
         <module>flame-components</module>
-        <module>flame-components/flame-common</module>
     </modules>
 
 </project>
