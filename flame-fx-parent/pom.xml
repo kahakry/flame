@@ -4,18 +4,18 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <parent>
-        <groupId>com.kahakry.flame</groupId>
-        <artifactId>flame</artifactId>
-        <version>1.0.0-SNAPSHOT</version>
-    </parent>
-
+    <groupId>com.kahakry.flame</groupId>
     <artifactId>flame-fx-parent</artifactId>
-
+    <version>1.0.0-SNAPSHOT</version>
     <packaging>pom</packaging>
 
     <properties>
-        <!-- 插件版本号 -->
+        <!-- 基础属性 -->
+        <maven.compiler.release>21</maven.compiler.release>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+
+        <!-- 插件属性 -->
         <javafx-maven-plugin.version>0.0.8</javafx-maven-plugin.version>
     </properties>
 
@@ -47,7 +47,7 @@
     <build>
         <pluginManagement>
             <plugins>
-                <!-- Maven JavaFX 插件，用于运行 -->
+                <!-- JavaFX 运行插件 -->
                 <plugin>
                     <groupId>org.openjfx</groupId>
                     <artifactId>javafx-maven-plugin</artifactId>
