@@ -9,16 +9,16 @@
     <version>1.0.0-SNAPSHOT</version>
     <packaging>pom</packaging>
 
+    <modules>
+        <module>flame-common</module>
+    </modules>
+
     <properties>
         <!-- 基础属性 -->
         <maven.compiler.release>21</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
     </properties>
-
-    <modules>
-        <module>flame-common</module>
-    </modules>
 
     <dependencies>
         <!-- slf4j-api -->
